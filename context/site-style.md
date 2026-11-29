@@ -1,26 +1,26 @@
-# Site style — Jardin Parisien
+# Site style — Quiet editorial
 
 Site: https://nclcc.github.io. Next.js static export; content width max-w-4xl.
 
-Current direction, selected 10 November 2026: a colourful luxury product with rich emerald, sage, deep Bordeaux and warm gold. Editorial serif typography, measured whitespace, thin borders and minimal shadows. This supersedes all former dark/light palettes.
+Current direction, refined 29 November 2026: a quiet, light editorial palette: clean ivory, eucalyptus used sparingly, and restrained brass. Editorial serif typography, measured whitespace, thin borders and minimal shadows. This supersedes the former saturated emerald treatment.
 
 | Role | Light | Dark |
 | --- | --- | --- |
-| Page | #CEDDBF | #0E3025 |
-| Surfaces | #BFD2AB | #184534 |
-| Primary action | #7A3049 | #9C445D |
-| Text | #293426 | #F0EBD5 |
-| Secondary text | #3F4B36 | #D1DCC6 |
-| Muted text | #435139 | #B4C7A2 |
-| Homepage headline and Mandelbrot quote | #6D501A | #E8C776 |
-| Hero panel | #143D2C | #0A241B |
-| Brass details | #9B7836 | #C9A650 |
+| Page | #FCFBF8 | #22362F |
+| Surfaces | #F1F4EF | #2E473E |
+| Primary action | #386557 | #B87582 |
+| Text | #24332F | #F8F8F3 |
+| Secondary text | #586963 | #DCE6DB |
+| Muted text | #7A8780 | #BFCFC1 |
+| Homepage headline and Mandelbrot quote | #697255 | #E3CEA0 |
+| Hero panel | #E8F0E8 | #294C3F |
+| Brass details | #A77E4D | #D0B271 |
 
-- The hero tree sits on an emerald panel in both themes, without an outline, with sage/gold branches. Keep background trees very faint.
+- The hero mark sits on a pale eucalyptus field in light mode and a muted green field in dark mode, without an outline. Keep it quiet and secondary to the copy.
 - Cormorant Garamond editorial headings, Inter body and controls, Fira Code metadata.
 - All non-body text uses the gold/yellow accent: headings, labels, metadata, navigation, links, controls and footer. Body paragraphs retain espresso/linen colouring. Light mode uses the deeper antique-gold counterpart for contrast.
 - Explicit chart tokens: Bordeaux observed, sage counterfactual, transparent sage uncertainty bands. No chart has been added solely to display these tokens.
-- The accessible header toggle remembers light/dark choice in localStorage as complexa-theme; without a saved choice, default to the dark theme regardless of device preference. Render dark on the server as well. Document this functional storage in the cookie notice.
+- The accessible header toggle remembers light/dark choice in localStorage as complexa-theme; without a saved choice, default to the light theme regardless of device preference. Render light on the server as well. Document this functional storage in the cookie notice.
 - Keep the homepage contact compact and legal links visible. Respect reduced motion and keyboard focus.
 - Preserve substantive copy, legal notices, CV download and navigation during visual changes. No liquid scroll effects have been added.
 

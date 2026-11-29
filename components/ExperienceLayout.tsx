@@ -6,6 +6,10 @@ interface ExperienceLayoutProps {
   title: string;
   role: string;
   period: string;
+  startingPoint?: string;
+  destination?: string;
+  visual?: React.ReactNode;
+  summary?: string;
   children: React.ReactNode;
   italian?: boolean;
 }
@@ -15,6 +19,10 @@ export default function ExperienceLayout({
   title,
   role,
   period,
+  startingPoint,
+  destination,
+  visual,
+  summary,
   children,
   italian = false,
 }: ExperienceLayoutProps) {
@@ -22,10 +30,12 @@ export default function ExperienceLayout({
     <article className="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12 animate-fade-up">
       <Link
         href={italian ? "/it/experience/" : "/experience/"}
-        className="inline-flex items-center gap-1.5 text-sm mb-8 hover:opacity-80"
+        className="mobile-back-link inline-flex items-center gap-1.5 text-sm mb-8 hover:opacity-80"
+        aria-label={italian ? "Torna alle esperienze" : "Back to experience"}
         style={{ color: "var(--bk-sienna)" }}
       >
-        <ArrowLeft size={14} /> {italian ? "Torna alle esperienze" : "Back to experience"}
+        <ArrowLeft size={16} aria-hidden="true" />
+        <span>{italian ? "Torna alle esperienze" : "Back to experience"}</span>
       </Link>
 
       <div
@@ -47,7 +57,22 @@ export default function ExperienceLayout({
         {role} · {period}
       </div>
 
-      <hr className="hr-bk mt-8 mb-2" />
+      {visual ?? (startingPoint && destination && (
+        <section className="case-study-shift" aria-label={italian ? "Trasformazione del progetto" : "Project transformation"}>
+          <div className="case-study-shift__item">
+            <span>{italian ? "Punto di partenza" : "Starting point"}</span>
+            <p>{startingPoint}</p>
+          </div>
+          <div className="case-study-shift__item case-study-shift__item--result">
+            <span>{italian ? "Dove siamo arrivati" : "Where it landed"}</span>
+            <p>{destination}</p>
+          </div>
+        </section>
+      ))}
+
+      {summary && <p className="case-study-summary">{summary}</p>}
+
+      {children && <hr className="hr-bk mt-8 mb-2" />}
 
       <div className="prose-bk">{children}</div>
     </article>

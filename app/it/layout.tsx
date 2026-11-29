@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     locale: "it_IT",
     title: "Nicolò Ciccarone — Modellazione quantitativa e inferenza causale",
     description: "Modelli quantitativi e sistemi di dati per imprese e ricerca pubblica.",
-    url: "https://nclcc.github.io/it/",
+    url: "https://complexalabs.org/it/",
     images: ["/og.png"],
   },
 };

@@ -14,6 +14,6 @@ Working in B2B staffing, I keep seeing the same four ways a standard propensity 
 The fix isn't a fancier classifier. It's tracking each client's evolving need across services, and pinning down the real cross-sell directions from how demand actually moves — independently of your own recommendations. Get that right and the model keeps working once it starts shaping decisions.
 
 New essay on the why, and the honest limits:
-https://nclcc.github.io/posts/recommender-is-an-intervention/
+https://complexalabs.org/posts/recommender-is-an-intervention/
 
 #CausalInference #MachineLearning #Recommenders #DataScience #B2B

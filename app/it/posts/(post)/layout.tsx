@@ -23,10 +23,12 @@ export default function PostLayout({ children }: { children: React.ReactNode }) 
 
       <Link
         href="/it/posts/"
-        className="inline-flex items-center gap-1.5 text-sm mb-8 hover:opacity-80"
+        className="mobile-back-link inline-flex items-center gap-1.5 text-sm mb-8 hover:opacity-80"
+        aria-label="Tutti gli articoli"
         style={{ color: "var(--bk-sienna)" }}
       >
-        <ArrowLeft size={14} /> Tutti gli articoli
+        <ArrowLeft size={16} aria-hidden="true" />
+        <span>Tutti gli articoli</span>
       </Link>
 
       <div className="prose-bk">{children}</div>

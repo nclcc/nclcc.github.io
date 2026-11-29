@@ -12,8 +12,8 @@ La soglia è semplice: quando r > c, il costo degli errori cresce. Con tassi var
 
 Il punto non è sostenere che la revisione multi-agente fallisca sempre. È renderla misurabile: stimare quanto corregge, quanto propaga e quanto è esposta a eventi rari ma costosi.
 
-Paper completo: https://nclcc.github.io/posts/when-review-amplifies-error/
-PDF: https://nclcc.github.io/papers/error-dynamics-in-bot-conversations.pdf
+Paper completo: https://complexalabs.org/posts/when-review-amplifies-error/
+PDF: https://complexalabs.org/papers/error-dynamics-in-bot-conversations.pdf
 
 #ArtificialIntelligence #MultiAgentSystems #RiskManagement #AppliedProbability #MachineLearning
 
@@ -33,7 +33,7 @@ The threshold is simple: when r > c, error cost grows. With variable rates, stab
 
 The point is not that multi-agent review always fails. It is to make it measurable: estimate how much a process corrects, how much it propagates, and how exposed it is to rare but costly failures.
 
-Full paper: https://nclcc.github.io/posts/when-review-amplifies-error/
-PDF: https://nclcc.github.io/papers/error-dynamics-in-bot-conversations.pdf
+Full paper: https://complexalabs.org/posts/when-review-amplifies-error/
+PDF: https://complexalabs.org/papers/error-dynamics-in-bot-conversations.pdf
 
 #ArtificialIntelligence #MultiAgentSystems #RiskManagement #AppliedProbability #MachineLearning

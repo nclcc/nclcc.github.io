@@ -14,8 +14,8 @@ export default function Privacy() {
           This information is provided under Article 13 of Regulation (EU) 2016/679 (GDPR).
         </p>
         <p>
-          This notice covers browsing https://nclcc.github.io and contacting its operator,
-          Nicolò Ciccarone (Complexa Labs), VAT IT09082330722, Piazza Caduti del Terrorismo, 10,
+          This notice covers browsing https://complexalabs.org and contacting its operator,
+          Nicolò Ciccarone (Complexa Labs), VAT 09082330722, Piazza Caduti del Terrorismo, 10,
           Bitonto, Bari, Italy. For privacy enquiries or rights requests, email
           {" "}<a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.
         </p>

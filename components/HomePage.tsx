@@ -1,48 +1,52 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Download, Mail, Github, Linkedin, ArrowUpRight } from "lucide-react";
-import FractalTreeHero from "@/components/FractalTreeHero";
+import { Mail, ArrowDown, ArrowUpRight } from "lucide-react";
+import OrbitMark from "@/components/OrbitMark";
 
 const proofsEN = [
   {
     href: "/experience/time2fill/",
-    eyebrow: "Staffing · 2027",
-    title: "Time2Fill vacancy forecasts",
+    eyebrow: "01 · Forecast",
+    title: "Vacancy-fill forecasts for staffing teams",
+    before: "Open vacancies, but no live view of remaining time or risk.",
+    after: "Daily vacancy-level forecasts that show where to intervene.",
   },
   {
-    href: "/experience/labourlens/",
-    eyebrow: "Labour market · 2027",
-    title: "LabourLens market dynamics",
+    href: "/experience/staffing-cltv-nbp/",
+    eyebrow: "02 · Decide",
+    title: "Lifetime value and next-best-product decisions",
+    before: "Commercial choices driven by account heuristics.",
+    after: "Value estimates and causal next-best-product recommendations.",
   },
   {
-    href: "/experience/climpact/",
-    eyebrow: "Climate litigation · 2027",
-    title: "Open-weight climate-trial expert",
-  },
-];
-
-const exploreEN = [
-  {
-    href: "/experience/",
-    eyebrow: "Work",
-    title: "Selected engagements",
-    desc: "Quantitative modelling and data engineering across staffing, labour markets, research, and enterprise.",
-  },
-  {
-    href: "/philosophy/",
-    eyebrow: "Approach",
-    title: "A philosophy of honest measurement",
-    desc: "Six principles on why complexity demands different tools — and why convenience is not a virtue.",
+    href: "/experience/spark-pipeline-rearch/",
+    eyebrow: "03 · Build",
+    title: "A distributed data pipeline built to scale",
+    before: "A single-node ingest bottleneck constrained growth.",
+    after: "A distributed production pipeline that cut ingestion time by 70%.",
   },
 ];
 
 const en = {
   proofs: proofsEN,
-  explore: exploreEN,
-  headline: "Models that take the inconvenient case seriously.",
-  intro: "Extreme-value and causal work for systems where averages lie — finance, staffing, and public research.",
-  method: "Most quantitative tooling assumes stationarity, finite variance, and independent shocks. The work I take on does not. Research runs through",
-  download: "Download CV",
+  headline: "Decision models and data systems for complex organisations.",
+  intro: "I help teams turn incomplete data and unstable systems into reliable forecasts, better decisions, and working products.",
+  services: [
+    { title: "Forecast", desc: "Build forecasts, survival models, and scenarios that make uncertainty usable.", href: "#forecast-work", image: "/forecast-editorial.png" },
+    { title: "Decide", desc: "Use causal inference and decision models to understand what actions will actually change.", href: "#decide-work", image: "/decide-editorial.png" },
+    { title: "Build", desc: "Ship data pipelines, applied AI, and technical products from first design to production.", href: "#build-work", image: "/build-editorial.png" },
+  ],
+  solutionEyebrow: "What I build for businesses",
+  solutionTitle: "Custom AI and decision systems for your company’s data.",
+  solutionIntro: "I deliver three concrete kinds of system: AI that reads and structures documents and operational text; models that forecast demand, timing, and scenarios; and tools that recommend the next best action inside your existing workflows.",
+  solutionSteps: [
+    { title: "Automate knowledge work", desc: "Turn any kind of data — from documents and emails to operational systems — into structured information your team can use." },
+    { title: "Forecast and decide", desc: "Predict outcomes, compare scenarios, and recommend the next action with quantified uncertainty." },
+    { title: "Make data operational", desc: "Connect models to robust pipelines and business tools so they run reliably at scale." },
+  ],
+  solutionAction: "Discuss an AI use case",
+  projects: "See selected work",
+  contactAction: "Discuss a project",
   contactTitle: "Get in touch",
   contactIntro: "For consulting, research collaboration, or questions about the work:",
   privacyIntro: "Email is used to handle your enquiry. Non-client enquiries are deleted within 12 months of the last contact. Read the",
@@ -53,43 +57,47 @@ const en = {
 const proofsIT = [
   {
     href: "/it/experience/time2fill/",
-    eyebrow: "Risorse umane · 2027",
-    title: "Time2Fill: previsioni sulle posizioni aperte",
+    eyebrow: "01 · Prevedere",
+    title: "Previsioni sui tempi di copertura delle posizioni",
+    before: "Posizioni aperte, ma nessuna lettura aggiornata di tempi e rischio.",
+    after: "Previsioni giornaliere per decidere dove intervenire.",
   },
   {
-    href: "/it/experience/labourlens/",
-    eyebrow: "Mercato del lavoro · 2027",
-    title: "LabourLens: dinamiche del mercato",
+    href: "/it/experience/staffing-cltv-nbp/",
+    eyebrow: "02 · Decidere",
+    title: "Lifetime value e next-best-product decisionale",
+    before: "Scelte commerciali guidate da euristiche sui clienti.",
+    after: "Stime di valore e suggerimenti del prossimo servizio fondati causalmente.",
   },
   {
-    href: "/it/experience/climpact/",
-    eyebrow: "Contenzioso climatico · 2027",
-    title: "Un modello a pesi aperti per i processi sul clima",
-  },
-];
-
-const exploreIT = [
-  {
-    href: "/it/experience/",
-    eyebrow: "Progetti",
-    title: "Progetti selezionati",
-    desc: "Modellazione quantitativa e ingegneria dei dati per risorse umane, mercato del lavoro, ricerca e imprese.",
-  },
-  {
-    href: "/it/philosophy/",
-    eyebrow: "Approccio",
-    title: "Una filosofia della misurazione onesta",
-    desc: "Sei principi sul perché la complessità richiede strumenti diversi — e la comodità non è una virtù.",
+    href: "/it/experience/spark-pipeline-rearch/",
+    eyebrow: "03 · Costruire",
+    title: "Una pipeline dati distribuita, fatta per scalare",
+    before: "Un collo di bottiglia su singolo nodo frenava la crescita.",
+    after: "Una pipeline distribuita in produzione che ha ridotto del 70% i tempi di ingestion.",
   },
 ];
 
 const it = {
   proofs: proofsIT,
-  explore: exploreIT,
-  headline: "Modelli che prendono sul serio i casi scomodi.",
-  intro: "Valori estremi e inferenza causale per sistemi in cui le medie ingannano — finanza, risorse umane e ricerca pubblica.",
-  method: "La maggior parte degli strumenti quantitativi presuppone stazionarietà, varianza finita e shock indipendenti. Il mio lavoro parte da altre premesse. La ricerca passa da",
-  download: "Scarica il CV",
+  headline: "Modelli decisionali e sistemi dati per organizzazioni complesse.",
+  intro: "Aiuto team a trasformare dati incompleti e sistemi instabili in previsioni affidabili, decisioni migliori e prodotti che funzionano.",
+  services: [
+    { title: "Prevedere", desc: "Costruire previsioni, survival model e scenari che rendono l’incertezza utilizzabile.", href: "#forecast-work", image: "/forecast-editorial.png" },
+    { title: "Decidere", desc: "Usare inferenza causale e modelli decisionali per capire quali azioni cambiano davvero il risultato.", href: "#decide-work", image: "/decide-editorial.png" },
+    { title: "Costruire", desc: "Portare in produzione pipeline dati, AI applicata e prodotti tecnici, dal disegno iniziale.", href: "#build-work", image: "/build-editorial.png" },
+  ],
+  solutionEyebrow: "Cosa realizzo per le imprese",
+  solutionTitle: "Sistemi AI e decisionali su misura per i dati della tua impresa.",
+  solutionIntro: "Consegno tre tipi concreti di sistema: AI che legge e struttura documenti e testi operativi; modelli che prevedono domanda, tempi e scenari; strumenti che suggeriscono la prossima azione dentro i processi di lavoro esistenti.",
+  solutionSteps: [
+    { title: "Automatizzare il lavoro informativo", desc: "Trasformo qualsiasi tipo di dato — da documenti ed email ai sistemi operativi — in informazioni strutturate che il team può usare." },
+    { title: "Prevedere e decidere", desc: "Stimo risultati, confronto scenari e suggerisco la prossima azione, con l’incertezza esplicita." },
+    { title: "Rendere operativi i dati", desc: "Collego modelli, pipeline robuste e strumenti aziendali perché funzionino in modo affidabile e scalabile." },
+  ],
+  solutionAction: "Parliamo di un caso d’uso AI",
+  projects: "Vedi i progetti",
+  contactAction: "Parliamo del tuo progetto",
   contactTitle: "Contattami",
   contactIntro: "Per consulenze, collaborazioni di ricerca o domande sul lavoro:",
   privacyIntro: "L’email viene utilizzata per gestire la richiesta. Le richieste che non diventano incarichi vengono eliminate entro 12 mesi dall’ultimo contatto. Leggi l’",
@@ -99,149 +107,111 @@ const it = {
 
 export default function HomePage({ italian = false }: { italian?: boolean }) {
   const copy = italian ? it : en;
-  const { proofs, explore } = copy;
+  const { proofs } = copy;
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-8 pb-6 sm:pt-16 sm:pb-8 animate-fade-up">
+    <div className="home-page animate-fade-up">
       {/* ── Hero ──────────────────────────────────────────────────── */}
-      <section id="about" className="mb-9 sm:mb-14">
-        <h1
-          className="font-serif text-3xl sm:text-4xl md:text-[3.5rem] font-medium leading-[1.08] max-w-3xl"
-          style={{ color: "var(--hero-accent)", letterSpacing: "-0.02em" }}
-        >
-          {copy.headline}
-        </h1>
-        <p
-          className="mt-4 max-w-2xl text-base sm:text-lg leading-relaxed"
-          style={{ color: "var(--bk-ink-mid)" }}
-        >
-          {copy.intro}
-        </p>
-
-        <div className="mt-8">
-          <FractalTreeHero quote italian={italian} />
-        </div>
-
-        <div className="grid gap-3 sm:grid-cols-3">
-          {proofs.map((p) => (
-            <Link
-              key={p.href}
-              href={p.href}
-              className="group block border rounded-md px-4 py-3.5 transition-colors hover:border-[var(--brass)]"
-              style={{ borderColor: "var(--bk-rule)", background: "var(--bk-cream-lt)" }}
-            >
-              <div className="flex items-start justify-between gap-2">
-                <div
-                  className="text-xs sm:text-[10px] uppercase tracking-wider font-mono"
-                  style={{ color: "var(--bk-eyebrow)" }}
-                >
-                  {p.eyebrow}
-                </div>
-                <ArrowUpRight
-                  size={14}
-                  className="mt-0.5 shrink-0 opacity-40 group-hover:opacity-100 transition"
-                  style={{ color: "var(--bk-sienna)" }}
-                />
-              </div>
-              <div
-                className="mt-1.5 font-serif text-xl sm:text-[17px] font-semibold leading-snug"
-                style={{ color: "var(--text-espresso)" }}
-              >
-                {p.title}
-              </div>
-            </Link>
-          ))}
-        </div>
-
-        <p className="mt-6 text-base sm:text-lg leading-relaxed" style={{ color: "var(--bk-ink-mid)" }}>
-          {copy.method}{" "}
-          <a
-            href="https://www.linkedin.com/company/complexalabs/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline decoration-1 underline-offset-2"
-            style={{ color: "var(--bk-sienna)" }}
-          >
-            Complexa Labs
-          </a>
-          .
-        </p>
-
-        <div className="home-actions mt-7 grid grid-cols-2 sm:flex sm:flex-wrap gap-3">
-          <a
-            href="mailto:info@complexalabs.org"
+      <section id="about" className="home-hero">
+        <div className="home-hero-copy">
+          <div className="home-kicker">Complexa Labs · {italian ? "Modelli, dati, decisioni" : "Models, data, decisions"}</div>
+          <h1 className="home-hero-title">{copy.headline}</h1>
+          <p className="home-hero-intro">{copy.intro}</p>
+          <div className="home-actions home-hero-actions">
+          <Link
+            href={italian ? "/it/experience/" : "/experience/"}
             className="primary-action inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium transition"
             style={{ background: "var(--bk-green)", color: "var(--action-foreground)" }}
           >
-            <Mail size={16} /> Email
-          </a>
+            {copy.projects} <ArrowUpRight size={16} />
+          </Link>
           <a
-            href={italian ? "/cv-it.pdf" : "/cv.pdf"}
-            download
+            href="mailto:info@complexalabs.org"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium border transition hover:bg-[var(--bk-cream-dk)]"
             style={{ borderColor: "var(--bk-rule)", color: "var(--hero-accent)" }}
           >
-            <Download size={16} /> {copy.download}
+            <Mail size={16} /> {copy.contactAction}
           </a>
-          <a
-            href="https://www.linkedin.com/in/nicolociccarone1997/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium border transition hover:bg-[var(--bk-cream-dk)]"
-            style={{ borderColor: "var(--bk-rule)", color: "var(--hero-accent)" }}
-          >
-            <Linkedin size={16} /> LinkedIn
-          </a>
-          <a
-            href="https://github.com/nclcc"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium border transition hover:bg-[var(--bk-cream-dk)]"
-            style={{ borderColor: "var(--bk-rule)", color: "var(--hero-accent)" }}
-          >
-            <Github size={16} /> GitHub
-          </a>
+          </div>
+        </div>
+        <div className="home-mark-wrap" aria-hidden="true">
+          <div className="home-mark-orbit" />
+          <OrbitMark />
+        </div>
+        <p className="home-scroll-hint">{italian ? "Scorri per esplorare" : "Scroll to explore"}</p>
+      </section>
+
+      <section className="home-services" aria-label={italian ? "Servizi" : "Services"}>
+        <div className="home-services-intro">
+          <div className="home-kicker">{italian ? "Servizi" : "Services"}</div>
+        </div>
+        <div className="home-service-grid">
+          {copy.services.map((service, index) => (
+            <Link key={service.title} href={service.href} className={`home-service-panel home-service-panel--${index}`}>
+              <Image src={service.image} alt="" fill sizes="(min-width: 768px) 33vw, 100vw" className="home-service-image" />
+              <span className="home-service-number">0{index + 1}</span>
+              <div>
+                <h3>{service.title}</h3>
+                <p>{service.desc}</p>
+              </div>
+              <span className="home-service-link">{italian ? "Vedi il case study" : "See selected work"} <ArrowDown size={18} aria-hidden="true" /></span>
+            </Link>
+          ))}
         </div>
       </section>
 
-      <hr className="hr-bk" />
-
-      {/* ── Explore — pathways to the philosophy & experience pages ──── */}
-      <section className="mt-8 sm:mt-12 grid gap-4 sm:grid-cols-2">
-        {explore.map((e) => (
-          <Link
-            key={e.href}
-            href={e.href}
-            className="group block border rounded-md p-5 transition-colors hover:border-[var(--brass)]"
-            style={{ borderColor: "var(--bk-rule)", background: "var(--bk-cream-lt)" }}
-          >
-            <div className="flex items-start justify-between gap-4">
-              <div
-                className="text-[10px] sm:text-xs uppercase tracking-wider font-mono mb-1"
-                style={{ color: "var(--bk-eyebrow)" }}
+      <div className="home-content">
+        <section id="selected-work" className="home-work" aria-label={italian ? "Esempi di lavoro" : "Examples of work"}>
+          <div className="home-kicker">{italian ? "Progetti" : "Selected work"}</div>
+          <div className="grid gap-4 lg:grid-cols-3 mt-5">
+            {proofs.map((p, index) => (
+              <Link
+                key={p.href}
+                id={["forecast-work", "decide-work", "build-work"][index]}
+                href={p.href}
+                className="group block min-h-72 border rounded-md p-6 sm:p-7 transition-colors hover:border-[var(--brass)]"
+                style={{ borderColor: "var(--bk-rule)", background: "var(--bk-cream-lt)" }}
               >
-                {e.eyebrow}
+                <div className="flex items-start justify-between gap-2">
+                  <div className="text-xs sm:text-[10px] uppercase tracking-wider font-mono" style={{ color: "var(--bk-eyebrow)" }}>{p.eyebrow}</div>
+                  <ArrowUpRight size={14} className="mt-0.5 shrink-0 opacity-40 group-hover:opacity-100 transition" style={{ color: "var(--bk-sienna)" }} />
+                </div>
+                <div className="mt-3 font-serif text-2xl sm:text-3xl font-semibold leading-tight" style={{ color: "var(--text-espresso)" }}>{p.title}</div>
+                <div className="mt-6 space-y-4 text-sm leading-relaxed" style={{ color: "var(--bk-ink-mid)" }}>
+                  <p><span className="block mb-1 text-[10px] uppercase tracking-wider font-mono" style={{ color: "var(--bk-eyebrow)" }}>{italian ? "Prima" : "Before"}</span>{p.before}</p>
+                  <p><span className="block mb-1 text-[10px] uppercase tracking-wider font-mono" style={{ color: "var(--bk-sienna)" }}>{italian ? "Dopo" : "After"}</span>{p.after}</p>
+                </div>
+                <span className="mt-6 inline-block text-xs uppercase tracking-wider font-mono" style={{ color: "var(--bk-sienna)" }}>{italian ? "Leggi il case study" : "Read the case study"}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </div>
+
+      <section className="home-solution" aria-labelledby="solution-title">
+        <Image src="/build-editorial.png" alt="" fill sizes="100vw" className="home-solution-image" />
+        <div className="home-solution-inner">
+          <div>
+            <div className="home-kicker">{copy.solutionEyebrow}</div>
+            <h2 id="solution-title">{copy.solutionTitle}</h2>
+          </div>
+          <div className="home-solution-side">
+            <p>{copy.solutionIntro}</p>
+            <a href="mailto:info@complexalabs.org" className="home-solution-action"><Mail size={16} /> {copy.solutionAction}</a>
+          </div>
+          <div className="home-solution-steps">
+            {copy.solutionSteps.map((step, index) => (
+              <div key={step.title}>
+                <span>0{index + 1}</span>
+                <h3>{step.title}</h3>
+                <p>{step.desc}</p>
               </div>
-              <ArrowUpRight
-                size={18}
-                className="mt-0.5 opacity-40 group-hover:opacity-100 transition"
-                style={{ color: "var(--bk-sienna)" }}
-              />
-            </div>
-            <h2
-              className="font-serif text-lg font-semibold leading-snug"
-              style={{ color: "var(--bk-green-dk)" }}
-            >
-              {e.title}
-            </h2>
-            <p className="mt-2 text-sm leading-relaxed" style={{ color: "var(--bk-ink-mid)" }}>
-              {e.desc}
-            </p>
-          </Link>
-        ))}
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* ── Contact ────────────────────────────────────────────────── */}
-      <section id="contact" className="mt-10 sm:mt-16">
+      <section id="contact" className="home-content mt-10 sm:mt-16 pb-10 sm:pb-16">
         <hr className="hr-bk mb-6" />
         <div className="grid grid-cols-[minmax(0,1fr)_min(44vw,11rem)] sm:grid-cols-[8rem_minmax(0,1fr)] items-center sm:items-start gap-x-4 sm:gap-x-6 gap-y-3">
           <Image

@@ -112,7 +112,7 @@ website_writer.append((website_x, 98), website, font=website_font,
 website_writer.write_text(doc[0])
 doc[0].insert_link({'kind': fitz.LINK_URI,
                     'from': fitz.Rect(website_x, 88, website_x + website_width, 101),
-                    'uri': 'https://nclcc.github.io'})
+                    'uri': 'https://complexalabs.org'})
 
 # Make room for secondary education before the final languages section.
 # Copy the complete section, including its rule, to preserve the reference design.

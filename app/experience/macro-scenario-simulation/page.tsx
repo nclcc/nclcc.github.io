@@ -1,4 +1,5 @@
 import ExperienceLayout from "@/components/ExperienceLayout";
+import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Macroeconomic scenario simulation · Nicolò Ciccarone",
@@ -11,25 +12,19 @@ export default function Page() {
       title="Macroeconomic scenario simulation"
       role="Quantitative engineer"
       period="2025"
+      summary="Scenario paths are recast as constrained optimisation, so domain experts can identify the best feasible path without writing solver code."
+      visual={<CaseStudyProof
+        before={{ label: "Before", value: "What happens if?" }}
+        built={{ label: "Built", value: "Constrained optimisation" }}
+        now={{ label: "Now", value: "What is achievable?" }}
+      />}
     >
       <h2>The problem</h2>
-      <p>
-        Scenario work could simulate forward paths of linked macroeconomic variables. It
-        could not ask, under a set of constraints, what feasible path is best.
-      </p>
-
+      <p>Scenario work could simulate forward paths of linked macroeconomic variables. It could not ask, under a set of constraints, what feasible path was best.</p>
       <h2>Approach</h2>
-      <p>
-        Recast each scenario as constrained non-linear optimisation, with a solver layer
-        that can handle both smooth and awkward objective surfaces, and an interface that
-        domain experts can run without writing solver code.
-      </p>
-
+      <p>Each scenario is recast as constrained non-linear optimisation, with a solver layer that handles both smooth and awkward objective surfaces and an interface domain experts can run without writing solver code.</p>
       <h2>Outcome</h2>
-      <p>
-        Scenario design that answers &quot;what is achievable&quot; rather than only
-        &quot;what happens if&quot;.
-      </p>
+      <p>Scenario design answers “what is achievable” rather than only “what happens if”.</p>
     </ExperienceLayout>
   );
 }

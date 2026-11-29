@@ -5,7 +5,7 @@ export const themeInitializationScript = `(() => {
   let theme;
   try { theme = localStorage.getItem(${JSON.stringify(THEME_STORAGE_KEY)}); } catch {}
   if (theme !== 'light' && theme !== 'dark') {
-    theme = 'dark';
+    theme = 'light';
   }
   document.documentElement.dataset.theme = theme;
 })();`;

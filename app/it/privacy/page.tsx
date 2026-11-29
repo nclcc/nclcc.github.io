@@ -12,12 +12,12 @@ export default function Privacy() {
     <LegalPage locale="it" title="Informativa privacy">
       <p>
         Informativa ai sensi dell’art. 13 del Regolamento (UE) 2016/679 (GDPR),
-        relativa alla navigazione su https://nclcc.github.io e ai contatti avviati tramite il sito.
+        relativa alla navigazione su https://complexalabs.org e ai contatti avviati tramite il sito.
       </p>
       <h2>1. Titolare del trattamento</h2>
       <p>
         Nicolò Ciccarone, Piazza Caduti del Terrorismo, 10, Bitonto, Bari, Italia,
-        partita IVA IT09082330722. Per informazioni e per esercitare i diritti:
+        partita IVA 09082330722. Per informazioni e per esercitare i diritti:
         {" "}<a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.
         Complexa Labs è il nome utilizzato sul sito per presentare le attività.
       </p>

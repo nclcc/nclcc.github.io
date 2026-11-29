@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { SiteBrandLink, SiteHeaderControls, SiteFooterLinks, SiteSkipLink, TaxLabel } from "@/components/SiteNavigation";
 import { themeInitializationScript } from "@/lib/theme";
-import FractalTreeBackground from "@/components/FractalTreeBackground";
 import "./globals.css";
 
 const inter = localFont({
@@ -35,7 +34,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const SITE_URL = "https://nclcc.github.io";
+const SITE_URL = "https://complexalabs.org";
 const SITE_TITLE = "Nicolò Ciccarone — Quantitative Modelling & Causal Inference";
 const SITE_DESCRIPTION =
   "Quantitative models and data systems for enterprise clients across financial services, staffing, automotive SaaS, and public research, rooted in fractal theory and extreme value statistics.";
@@ -70,14 +69,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${inter.variable} ${firaCode.variable} ${editorialSerif.variable}`}>
+    <html lang="en" data-theme="light" suppressHydrationWarning className={`${inter.variable} ${firaCode.variable} ${editorialSerif.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitializationScript }} />
         <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.lang = /^\\/it(?:\\/|$)/.test(location.pathname) ? "it" : "en";' }} />
       </head>
       <body className="antialiased min-h-screen flex flex-col relative">
         <SiteSkipLink />
-        <FractalTreeBackground />
         <svg aria-hidden="true" width="0" height="0" className="absolute pointer-events-none">
           <defs>
             <filter id="wordmark-cream" colorInterpolationFilters="sRGB">
@@ -94,7 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           className="border-b relative"
           style={{ borderColor: "var(--bk-rule)", zIndex: 1, background: "var(--bk-cream)" }}
         >
-          <div className="site-header-inner max-w-4xl mx-auto">
+          <div className="site-header-inner">
             <SiteBrandLink>
               {/* Crop the asset's built-in margins so the actual wordmark,
                   rather than its empty canvas, determines the header size. */}
@@ -116,10 +114,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           style={{ borderColor: "var(--bk-rule)", zIndex: 1, background: "var(--bk-cream)" }}
         >
           <div
-            className="max-w-4xl mx-auto px-4 sm:px-6 py-5 sm:py-6 text-sm flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-6"
+            className="px-4 sm:px-6 md:px-8 py-5 sm:py-6 text-sm flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-6"
             style={{ color: "var(--text-espresso)" }}
           >
-            <span className="min-w-0 leading-relaxed">© {new Date().getFullYear()} Nicolò Ciccarone · Complexa Labs · <TaxLabel /> IT09082330722</span>
+            <span className="min-w-0 leading-relaxed">© {new Date().getFullYear()} Nicolò Ciccarone · Complexa Labs · <TaxLabel /> 09082330722</span>
             <SiteFooterLinks />
           </div>
         </footer>

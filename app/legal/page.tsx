@@ -11,14 +11,14 @@ export default function Legal() {
     <LegalPage title="Legal notice">
         <h3>Website operator and contact details</h3>
         <p>
-          The website https://nclcc.github.io is operated by Nicolò Ciccarone and presents
+          The website https://complexalabs.org is operated by Nicolò Ciccarone and presents
           activities and content under the name Complexa Labs.
         </p>
         <address className="not-italic">
           Nicolò Ciccarone<br />
           Piazza Caduti del Terrorismo, 10<br />
           Bitonto, Bari, Italy<br />
-          VAT number: IT09082330722<br />
+          VAT number: 09082330722<br />
           Email: <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>
         </address>
         <h3>Content and services</h3>

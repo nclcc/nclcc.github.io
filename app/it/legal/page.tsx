@@ -10,12 +10,12 @@ export default function Legal() {
   return (
     <LegalPage locale="it" title="Note legali">
       <h2>Gestore e contatti</h2>
-      <p>Il sito https://nclcc.github.io è gestito da Nicolò Ciccarone e presenta attività e contenuti con il nome Complexa Labs.</p>
+      <p>Il sito https://complexalabs.org è gestito da Nicolò Ciccarone e presenta attività e contenuti con il nome Complexa Labs.</p>
       <address className="not-italic">
         Nicolò Ciccarone<br />
         Piazza Caduti del Terrorismo, 10<br />
         Bitonto, Bari, Italia<br />
-        Partita IVA: IT09082330722<br />
+        Partita IVA: 09082330722<br />
         Email: <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>
       </address>
       <h2>Contenuti e servizi</h2>
