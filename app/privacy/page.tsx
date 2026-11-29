@@ -17,7 +17,7 @@ export default function Privacy() {
           This notice covers browsing https://nclcc.github.io and contacting its operator,
           Nicolò Ciccarone (Complexa Labs), VAT IT09082330722, Piazza Caduti del Terrorismo, 10,
           Bitonto, Bari, Italy. For privacy enquiries or rights requests, email
-          {" "}<a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>.
+          {" "}<a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.
         </p>
         <p>
           GitHub Pages receives connection data, including your IP address and HTTP request

@@ -56,7 +56,7 @@ export default function Cookies() {
         applicano le loro informative e impostazioni sui cookie.
       </p>
       <h2>Contatti</h2>
-      <p>Per domande: <a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>.</p>
+      <p>Per domande: <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.</p>
 
     </LegalPage>
   );

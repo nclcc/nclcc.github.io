@@ -7,7 +7,7 @@ export default function CusdisComments({ title }: { title: string }) {
       <h2>Discuss this post</h2>
       <p>
         Send your thoughts on “{title}” to{" "}
-        <a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>.
+        <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.
         Messages are private and are not published as comments.
       </p>
       <p className="text-sm">

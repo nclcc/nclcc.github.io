@@ -19,7 +19,7 @@ export default function Legal() {
           Piazza Caduti del Terrorismo, 10<br />
           Bitonto, Bari, Italy<br />
           VAT number: IT09082330722<br />
-          Email: <a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>
+          Email: <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>
         </address>
         <h3>Content and services</h3>
         <p>

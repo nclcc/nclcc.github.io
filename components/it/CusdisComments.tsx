@@ -7,7 +7,7 @@ export default function CusdisComments({ title }: { title: string }) {
       <h2>Parliamo di questo articolo</h2>
       <p>
         Invia le tue riflessioni su “{title}” a{" "}
-        <a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>.
+        <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.
         I messaggi sono privati e non vengono pubblicati come commenti.
       </p>
       <p className="text-sm">

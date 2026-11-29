@@ -18,7 +18,7 @@ export default function Privacy() {
       <p>
         Nicolò Ciccarone, Piazza Caduti del Terrorismo, 10, Bitonto, Bari, Italia,
         partita IVA IT09082330722. Per informazioni e per esercitare i diritti:
-        {" "}<a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>.
+        {" "}<a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.
         Complexa Labs è il nome utilizzato sul sito per presentare le attività.
       </p>
       <h2>2. Dati trattati, finalità e basi giuridiche</h2>
@@ -101,7 +101,7 @@ export default function Privacy() {
         puoi revocarlo senza pregiudicare il trattamento precedente alla revoca.
       </p>
       <p>
-        Scrivi a <a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>.
+        Scrivi a <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.
         Riceverai riscontro di regola entro un mese; in caso di proroga consentita dalla legge
         sarai informato entro lo stesso termine. Puoi proporre reclamo al
         {" "}<a href="https://www.garanteprivacy.it/home/diritti/come-agire-per-tutelare-i-tuoi-dati-personali">Garante per la protezione dei dati personali</a>

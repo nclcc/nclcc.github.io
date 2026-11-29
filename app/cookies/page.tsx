@@ -55,7 +55,7 @@ export default function Cookies() {
           and cookie settings then apply.
         </p>
         <h3>Contact</h3>
-        <p>For questions, email <a href="mailto:niciccarone@gmail.com">niciccarone@gmail.com</a>.</p>
+        <p>For questions, email <a href="mailto:info@complexalabs.org">info@complexalabs.org</a>.</p>
 
     </LegalPage>
   );

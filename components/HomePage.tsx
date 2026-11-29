@@ -168,7 +168,7 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
 
         <div className="home-actions mt-7 grid grid-cols-2 sm:flex sm:flex-wrap gap-3">
           <a
-            href="mailto:nicicca@proton.me"
+            href="mailto:info@complexalabs.org"
             className="primary-action inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium transition"
             style={{ background: "var(--bk-green)", color: "var(--action-foreground)" }}
           >
@@ -263,11 +263,11 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
               {copy.contactIntro}{" "}
               <span className="whitespace-nowrap text-[11px] sm:text-sm">
                 <a
-                  href="mailto:nicicca@proton.me"
+                  href="mailto:info@complexalabs.org"
                   className="underline decoration-1 underline-offset-2"
                   style={{ color: "var(--bk-sienna)" }}
                 >
-                  nicicca@proton.me
+                  info@complexalabs.org
                 </a>.
               </span>
             </p>
