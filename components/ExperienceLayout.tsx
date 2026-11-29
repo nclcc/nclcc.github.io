@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import MobileBackLink from "@/components/MobileBackLink";
 
 interface ExperienceLayoutProps {
   sector: string;
@@ -28,15 +27,7 @@ export default function ExperienceLayout({
 }: ExperienceLayoutProps) {
   return (
     <article className="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12 animate-fade-up">
-      <Link
-        href={italian ? "/it/experience/" : "/experience/"}
-        className="mobile-back-link inline-flex items-center gap-1.5 text-sm mb-8 hover:opacity-80"
-        aria-label={italian ? "Torna alle esperienze" : "Back to experience"}
-        style={{ color: "var(--bk-sienna)" }}
-      >
-        <ArrowLeft size={16} aria-hidden="true" />
-        <span>{italian ? "Torna alle esperienze" : "Back to experience"}</span>
-      </Link>
+      <MobileBackLink href={italian ? "/it/experience/" : "/experience/"} label={italian ? "Torna alle esperienze" : "Back to experience"} />
 
       <div
         className="text-[10px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] font-mono mb-3 break-words"

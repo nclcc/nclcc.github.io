@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { SiteBrandLink, SiteHeaderControls, SiteFooterLinks, SiteSkipLink, TaxLabel } from "@/components/SiteNavigation";
+import GlobalMobileBackButton from "@/components/GlobalMobileBackButton";
 import { themeInitializationScript } from "@/lib/theme";
 import "./globals.css";
 
@@ -109,6 +110,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </header>
         <main id="main-content" tabIndex={-1} className="flex-1 relative" style={{ zIndex: 1 }}>{children}</main>
+        <GlobalMobileBackButton />
         <footer
           className="site-footer border-t mt-16 relative"
           style={{ borderColor: "var(--bk-rule)", zIndex: 1, background: "var(--bk-cream)" }}

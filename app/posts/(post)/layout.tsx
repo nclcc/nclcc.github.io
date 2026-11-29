@@ -1,6 +1,5 @@
-import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import FractalTreeHero from "@/components/FractalTreeHero";
+import MobileBackLink from "@/components/MobileBackLink";
 
 /**
  * Shared chrome for any individual post under app/posts/(post)/<slug>/page.mdx.
@@ -21,15 +20,7 @@ export default function PostLayout({ children }: { children: React.ReactNode }) 
     <article className="max-w-3xl mx-auto px-4 sm:px-6 py-6 sm:py-10 animate-fade-up">
       <FractalTreeHero />
 
-      <Link
-        href="/posts/"
-        className="mobile-back-link inline-flex items-center gap-1.5 text-sm mb-8 hover:opacity-80"
-        aria-label="All posts"
-        style={{ color: "var(--bk-sienna)" }}
-      >
-        <ArrowLeft size={16} aria-hidden="true" />
-        <span>All posts</span>
-      </Link>
+      <MobileBackLink href="/posts/" label="All posts" />
 
       <div className="prose-bk">{children}</div>
     </article>
