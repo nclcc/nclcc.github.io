@@ -89,9 +89,9 @@
 :root:not([data-theme="light"]) .theme-icon-moon { display: none; }
 
 @theme {
-  --font-sans: ui-sans-serif, "Inter", system-ui, -apple-system, sans-serif;
-  --font-mono: ui-monospace, "Fira Code", monospace;
-  --font-serif: ui-serif, "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-fira-code), ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+  --font-serif: var(--font-cormorant), "Iowan Old Style", Baskerville, Georgia, serif;
 }
 
 * { box-sizing: border-box; }

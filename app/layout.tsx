@@ -7,21 +7,27 @@ import "./globals.css";
 
 const inter = localFont({
   src: "./fonts/inter-latin-ext.woff2",
-  variable: "--font-sans",
+  variable: "--font-inter",
   weight: "100 900",
   display: "swap",
+  adjustFontFallback: false,
+  fallback: ["system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "sans-serif"],
 });
 const firaCode = localFont({
   src: "./fonts/fira-code-latin-ext.woff2",
-  variable: "--font-mono",
-  weight: "400 500",
+  variable: "--font-fira-code",
+  weight: "300 700",
   display: "swap",
+  adjustFontFallback: false,
+  fallback: ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "monospace"],
 });
 const editorialSerif = localFont({
   src: "./fonts/cormorant-garamond-latin-ext.woff2",
-  variable: "--font-serif",
-  weight: "400 600",
+  variable: "--font-cormorant",
+  weight: "300 700",
   display: "swap",
+  adjustFontFallback: false,
+  fallback: ["Iowan Old Style", "Baskerville", "Georgia", "serif"],
 });
 
 export const viewport: Viewport = {
