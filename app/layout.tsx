@@ -1,13 +1,28 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Fira_Code, Cormorant_Garamond } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteBrandLink, SiteHeaderControls, SiteFooterLinks, SiteSkipLink, TaxLabel } from "@/components/SiteNavigation";
 import { themeInitializationScript } from "@/lib/theme";
 import FractalTreeBackground from "@/components/FractalTreeBackground";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
-const firaCode = Fira_Code({ subsets: ["latin"], variable: "--font-mono", weight: ["400", "500"] });
-const editorialSerif = Cormorant_Garamond({ subsets: ["latin"], variable: "--font-serif", weight: ["400", "500", "600"] });
+const inter = localFont({
+  src: "./fonts/inter-latin-ext.woff2",
+  variable: "--font-sans",
+  weight: "100 900",
+  display: "swap",
+});
+const firaCode = localFont({
+  src: "./fonts/fira-code-latin-ext.woff2",
+  variable: "--font-mono",
+  weight: "400 500",
+  display: "swap",
+});
+const editorialSerif = localFont({
+  src: "./fonts/cormorant-garamond-latin-ext.woff2",
+  variable: "--font-serif",
+  weight: "400 600",
+  display: "swap",
+});
 
 export const viewport: Viewport = {
   width: "device-width",
