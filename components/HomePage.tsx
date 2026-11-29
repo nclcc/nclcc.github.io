@@ -38,7 +38,7 @@ const en = {
   ],
   solutionEyebrow: "What I build for businesses",
   solutionTitle: "Custom AI and decision systems for your company’s data.",
-  solutionIntro: "I deliver three concrete kinds of system: AI that reads and structures documents and operational text; models that forecast demand, timing, and scenarios; and tools that recommend the next best action inside your existing workflows.",
+  solutionIntro: "I deliver three concrete kinds of system: AI that interprets documents, emails, and operational data, extracts signals, and triggers decisions in workflows; models that forecast demand, timing, and scenarios; and tools that recommend and operationalise the next best action in existing processes.",
   solutionSteps: [
     { title: "Automate knowledge work", desc: "Turn any kind of data — from documents and emails to operational systems — into structured information your team can use." },
     { title: "Forecast and decide", desc: "Predict outcomes, compare scenarios, and recommend the next action with quantified uncertainty." },
@@ -89,7 +89,7 @@ const it = {
   ],
   solutionEyebrow: "Cosa realizzo per le imprese",
   solutionTitle: "Sistemi AI e decisionali su misura per i dati della tua impresa.",
-  solutionIntro: "Consegno tre tipi concreti di sistema: AI che legge e struttura documenti e testi operativi; modelli che prevedono domanda, tempi e scenari; strumenti che suggeriscono la prossima azione dentro i processi di lavoro esistenti.",
+  solutionIntro: "Consegno tre tipi concreti di sistema: AI che interpreta documenti, email e dati operativi, estrae segnali e attiva decisioni nei flussi di lavoro; modelli che prevedono domanda, tempi e scenari; strumenti che raccomandano la prossima azione e la rendono eseguibile nei processi esistenti.",
   solutionSteps: [
     { title: "Automatizzare il lavoro informativo", desc: "Trasformo qualsiasi tipo di dato — da documenti ed email ai sistemi operativi — in informazioni strutturate che il team può usare." },
     { title: "Prevedere e decidere", desc: "Stimo risultati, confronto scenari e suggerisco la prossima azione, con l’incertezza esplicita." },
