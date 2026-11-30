@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Mail, ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
 import OrbitMark from "@/components/OrbitMark";
+import SelectedWorkCards from "@/components/SelectedWorkCards";
 
 const proofsEN = [
   {
@@ -166,28 +167,7 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
       <div className="home-content">
         <section id="selected-work" className="home-work" aria-label={italian ? "Esempi di lavoro" : "Examples of work"}>
           <div className="home-kicker">{italian ? "Progetti" : "Selected work"}</div>
-          <div className="grid gap-4 lg:grid-cols-3 mt-5">
-            {proofs.map((p, index) => (
-              <Link
-                key={p.href}
-                id={["forecast-work", "decide-work", "build-work"][index]}
-                href={p.href}
-                className="group block min-h-72 border rounded-md p-6 sm:p-7 transition-colors hover:border-[var(--brass)]"
-                style={{ borderColor: "var(--bk-rule)", background: "var(--bk-cream-lt)" }}
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <div className="text-xs sm:text-[10px] uppercase tracking-wider font-mono" style={{ color: "var(--bk-eyebrow)" }}>{p.eyebrow}</div>
-                  <ArrowUpRight size={14} className="mt-0.5 shrink-0 opacity-40 group-hover:opacity-100 transition" style={{ color: "var(--bk-sienna)" }} />
-                </div>
-                <div className="mt-3 font-serif text-2xl sm:text-3xl font-semibold leading-tight" style={{ color: "var(--text-espresso)" }}>{p.title}</div>
-                <div className="mt-6 space-y-4 text-sm leading-relaxed" style={{ color: "var(--bk-ink-mid)" }}>
-                  <p><span className="block mb-1 text-[10px] uppercase tracking-wider font-mono" style={{ color: "var(--bk-eyebrow)" }}>{italian ? "Prima" : "Before"}</span>{p.before}</p>
-                  <p><span className="block mb-1 text-[10px] uppercase tracking-wider font-mono" style={{ color: "var(--bk-sienna)" }}>{italian ? "Dopo" : "After"}</span>{p.after}</p>
-                </div>
-                <span className="mt-6 inline-block text-xs uppercase tracking-wider font-mono" style={{ color: "var(--bk-sienna)" }}>{italian ? "Leggi il case study" : "Read the case study"}</span>
-              </Link>
-            ))}
-          </div>
+          <SelectedWorkCards proofs={proofs} italian={italian} />
         </section>
       </div>
 
