@@ -36,9 +36,9 @@ export const viewport: Viewport = {
 };
 
 const SITE_URL = "https://complexalabs.org";
-const SITE_TITLE = "Complexa Labs — Make complexity useful";
+const SITE_TITLE = "Complexa Labs — Data and AI systems for complex organisations";
 const SITE_DESCRIPTION =
-  "Quantitative models and data systems for enterprise clients across financial services, staffing, automotive SaaS, and public research, rooted in fractal theory and extreme value statistics.";
+  "Complexa Labs designs data pipelines, predictive and causal models, and production AI systems for reliable decisions in complex organisations.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
