@@ -32,6 +32,7 @@ const en = {
   proofs: proofsEN,
   headline: "Data and AI systems for reliable decisions in complex organisations.",
   intro: "We design pipelines, predictive and causal models, production AI systems so data and models work in real operational processes.",
+  privacyPrinciple: "Privacy by design · GDPR compliant",
   services: [
     { title: "Forecast", desc: "Build forecasts, survival models, and scenarios that make uncertainty usable.", href: "#forecast-work", image: "/forecast-editorial.png" },
     { title: "Decide", desc: "Use causal inference and decision models to understand what actions will actually change.", href: "#decide-work", image: "/decide-editorial.png" },
@@ -85,6 +86,7 @@ const it = {
   proofs: proofsIT,
   headline: "Sistemi dati e AI per decisioni affidabili in organizzazioni complesse.",
   intro: "Progettiamo pipeline, modelli predittivi e causali, e sistemi AI in produzione perché dati e modelli funzionino davvero nei processi operativi.",
+  privacyPrinciple: "Privacy by design · GDPR compliant",
   services: [
     { title: "Prevedere", desc: "Costruire previsioni, survival model e scenari che rendono l’incertezza utilizzabile.", href: "#forecast-work", image: "/forecast-editorial.png" },
     { title: "Decidere", desc: "Usare inferenza causale e modelli decisionali per capire quali azioni cambiano davvero il risultato.", href: "#decide-work", image: "/decide-editorial.png" },
@@ -121,6 +123,7 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
           <div className="home-kicker">Complexa Labs · {italian ? "Modelli, dati, decisioni" : "Models, data, decisions"}</div>
           <h1 className="home-hero-title">{copy.headline}</h1>
           <p className="home-hero-intro">{copy.intro}</p>
+          <p className="home-hero-privacy">{copy.privacyPrinciple}</p>
           <div className="home-actions home-hero-actions">
           <Link
             href={italian ? "/it/experience/" : "/experience/"}
@@ -180,7 +183,9 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
           </div>
           <div className="home-solution-side">
             <p>{copy.solutionIntro}</p>
-            <a href="mailto:info@complexalabs.org" className="home-solution-action"><Mail size={16} /> {copy.solutionAction}</a>
+            <div className="home-solution-cta">
+              <a href="mailto:info@complexalabs.org" className="home-solution-action"><Mail size={16} /> {copy.solutionAction}</a>
+            </div>
           </div>
           <div className="home-solution-steps">
             {copy.solutionSteps.map((step, index) => (
