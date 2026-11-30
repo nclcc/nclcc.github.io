@@ -7,6 +7,10 @@ next-env.d.ts
 .env*
 
 # LaTeX intermediates
+.cv-preview/
+cv-source/application-it.pdf
+cv-source/cv.pdf
+cv-source/parts/*.pdf
 cv-source/*.aux
 cv-source/*.log
 cv-source/*.out
