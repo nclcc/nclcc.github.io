@@ -36,7 +36,7 @@ export const viewport: Viewport = {
 };
 
 const SITE_URL = "https://complexalabs.org";
-const SITE_TITLE = "Nicolò Ciccarone — Quantitative Modelling & Causal Inference";
+const SITE_TITLE = "Complexa Labs — Make complexity useful";
 const SITE_DESCRIPTION =
   "Quantitative models and data systems for enterprise clients across financial services, staffing, automotive SaaS, and public research, rooted in fractal theory and extreme value statistics.";
 
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
-    siteName: "Nicolò Ciccarone",
+    siteName: "Complexa Labs",
     type: "website",
     images: [
       {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Nicolò Ciccarone — Quantitative modelling & causal inference",
+        alt: "Complexa Labs — Make complexity useful",
       },
     ],
   },

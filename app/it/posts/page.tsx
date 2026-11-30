@@ -18,7 +18,7 @@ export default function PostsIndex() {
         Appunti e saggi
       </p>
       <h1
-        className="font-serif text-3xl sm:text-4xl font-semibold leading-tight"
+        className="font-serif text-4xl sm:text-5xl font-semibold leading-tight"
         style={{ color: "var(--bk-green-dk)", letterSpacing: "-0.01em" }}
       >
         Articoli

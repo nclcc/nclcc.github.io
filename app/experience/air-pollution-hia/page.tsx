@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Air-pollution mortality Health Impact Assessment · Nicolò Ciccarone",
+  description: "A quantitative Health Impact Assessment estimating the mortality effects of air-pollution exposure for public research.",
 };
 
 export default function Page() {

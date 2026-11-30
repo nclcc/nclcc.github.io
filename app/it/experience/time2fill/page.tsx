@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Time2Fill — previsioni sulla copertura delle posizioni · Nicolò Ciccarone",
+  description: "Un modello di survival analysis giornaliero per stimare tempi residui e rischio di copertura delle posizioni aperte.",
 };
 
 export default function Page() {

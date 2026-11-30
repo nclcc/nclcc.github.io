@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Valutazione dell’impatto sanitario della mortalità da inquinamento atmosferico · Nicolò Ciccarone",
+  description: "Una valutazione quantitativa dell’impatto sanitario dell’esposizione all’inquinamento atmosferico sulla mortalità.",
 };
 
 export default function Page() {

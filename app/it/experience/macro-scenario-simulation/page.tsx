@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Simulazione di scenari macroeconomici · Nicolò Ciccarone",
+  description: "Una simulazione quantitativa di scenari macroeconomici per prendere decisioni nei servizi finanziari in condizioni di incertezza.",
 };
 
 export default function Page() {

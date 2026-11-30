@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Valore del cliente B2B e suggerimento del prossimo servizio · Nicolò Ciccarone",
+  description: "Un sistema decisionale causale per stimare il lifetime value B2B e suggerire il prossimo servizio per le imprese di staffing.",
 };
 
 export default function Page() {

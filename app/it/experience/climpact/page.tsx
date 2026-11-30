@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Climpact — modello a pesi aperti per i processi sul clima · Nicolò Ciccarone",
+  description: "Implementazione tecnica di un sistema esperto a pesi aperti per la ricerca e l’analisi del contenzioso climatico.",
 };
 
 export default function Page() {

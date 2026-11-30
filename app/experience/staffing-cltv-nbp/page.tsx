@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "B2B lifetime value & next-best-product recommender · Nicolò Ciccarone",
+  description: "A causal decision system for staffing businesses that estimates B2B customer lifetime value and recommends the next best product.",
 };
 
 export default function Page() {

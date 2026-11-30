@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Riprogettazione di una pipeline di acquisizione distribuita · Nicolò Ciccarone",
+  description: "Come una pipeline dati distribuita ha sostituito un collo di bottiglia su singolo nodo, riducendo i tempi di acquisizione del 70%.",
 };
 
 export default function Page() {

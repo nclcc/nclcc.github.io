@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "NLP for unstructured operational text · Nicolò Ciccarone",
+  description: "An NLP system that converts unstructured automotive operational text into structured, actionable data.",
 };
 
 export default function Page() {

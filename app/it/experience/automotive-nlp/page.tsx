@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "NLP per testi operativi non strutturati · Nicolò Ciccarone",
+  description: "Un sistema NLP che trasforma testi operativi automotive non strutturati in dati strutturati e utilizzabili.",
 };
 
 export default function Page() {

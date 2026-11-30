@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Distributed ingest pipeline re-architecture · Nicolò Ciccarone",
+  description: "How a distributed data-ingest pipeline replaced a single-node bottleneck and reduced ingestion time by 70%.",
 };
 
 export default function Page() {

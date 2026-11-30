@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Time2Fill — vacancy fill forecasting · Nicolò Ciccarone",
+  description: "A daily survival model for staffing teams that estimates remaining vacancy time and fill risk, helping recruiters prioritise intervention.",
 };
 
 export default function Page() {

@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "Climpact — open-weight expert on climate trials · Nicolò Ciccarone",
+  description: "Technical implementation of an open-weight expert system for research and analysis of climate litigation.",
 };
 
 export default function Page() {

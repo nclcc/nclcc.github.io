@@ -3,6 +3,7 @@ import CaseStudyProof from "@/components/CaseStudyProof";
 
 export const metadata = {
   title: "LabourLens — labour-market dynamics · Nicolò Ciccarone",
+  description: "A labour-market intelligence system that turns vacancy and workforce data into interpretable signals for decision makers.",
 };
 
 export default function Page() {
