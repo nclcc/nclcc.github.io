@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, ArrowDown, ArrowUpRight } from "lucide-react";
+import { Mail, ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
 import OrbitMark from "@/components/OrbitMark";
 
 const proofsEN = [
@@ -49,6 +49,8 @@ const en = {
   contactAction: "Discuss a project",
   contactTitle: "Get in touch",
   contactIntro: "For consulting, research collaboration, or questions about the work:",
+  linkedinLabel: "LinkedIn",
+  githubLabel: "GitHub",
   privacyIntro: "Email is used to handle your enquiry. Non-client enquiries are deleted within 12 months of the last contact. Read the",
   privacyLabel: "privacy notice / informativa privacy",
   beforeWriting: "before writing.",
@@ -100,6 +102,8 @@ const it = {
   contactAction: "Parliamo del tuo progetto",
   contactTitle: "Contattami",
   contactIntro: "Per consulenze, collaborazioni di ricerca o domande sul lavoro:",
+  linkedinLabel: "LinkedIn",
+  githubLabel: "GitHub",
   privacyIntro: "L’email viene utilizzata per gestire la richiesta. Le richieste che non diventano incarichi vengono eliminate entro 12 mesi dall’ultimo contatto. Leggi l’",
   privacyLabel: "informativa privacy",
   beforeWriting: "prima di scrivere.",
@@ -241,6 +245,30 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
                 </a>.
               </span>
             </p>
+            <div className="mt-4 flex flex-wrap gap-2" aria-label={italian ? "Profili professionali" : "Professional profiles"}>
+              <a
+                href="https://www.linkedin.com/in/nicolociccarone1997/"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-11 items-center gap-2 rounded-md border px-3 py-2 text-sm transition-colors hover:bg-[var(--bk-cream-dk)]"
+                style={{ borderColor: "var(--bk-rule)", color: "var(--bk-sienna)" }}
+              >
+                <Linkedin size={16} aria-hidden="true" />
+                {copy.linkedinLabel}
+                <ArrowUpRight size={14} aria-hidden="true" />
+              </a>
+              <a
+                href="https://github.com/nclcc"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-11 items-center gap-2 rounded-md border px-3 py-2 text-sm transition-colors hover:bg-[var(--bk-cream-dk)]"
+                style={{ borderColor: "var(--bk-rule)", color: "var(--bk-sienna)" }}
+              >
+                <Github size={16} aria-hidden="true" />
+                {copy.githubLabel}
+                <ArrowUpRight size={14} aria-hidden="true" />
+              </a>
+            </div>
           </div>
           <p className="col-span-2 sm:col-span-1 sm:col-start-2 text-sm sm:text-xs leading-relaxed" style={{ color: "var(--bk-ink-lt)" }}>
             {copy.privacyIntro}{" "}
