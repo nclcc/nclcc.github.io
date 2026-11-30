@@ -31,7 +31,7 @@ const proofsEN = [
 const en = {
   proofs: proofsEN,
   headline: "Data and AI systems for reliable decisions in complex organisations.",
-  intro: "We design pipelines, predictive and causal models, and production AI systems so data and models work in real operational processes.",
+  intro: "We design pipelines, predictive and causal models, production AI systems so data and models work in real operational processes.",
   services: [
     { title: "Forecast", desc: "Build forecasts, survival models, and scenarios that make uncertainty usable.", href: "#forecast-work", image: "/forecast-editorial.png" },
     { title: "Decide", desc: "Use causal inference and decision models to understand what actions will actually change.", href: "#decide-work", image: "/decide-editorial.png" },
