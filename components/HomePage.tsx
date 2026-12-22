@@ -112,6 +112,14 @@ const it = {
   beforeWriting: "prima di scrivere.",
 };
 
+function ButtonStitches() {
+  return (
+    <svg className="button-stitches" aria-hidden="true">
+      <rect width="100%" height="100%" rx="7" />
+    </svg>
+  );
+}
+
 export default function HomePage({ italian = false }: { italian?: boolean }) {
   const copy = italian ? it : en;
   const { proofs } = copy;
@@ -124,21 +132,15 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
           <h1 className="home-hero-title">{copy.headline}</h1>
           <p className="home-hero-intro">{copy.intro}</p>
           <p className="home-hero-privacy">{copy.privacyPrinciple}</p>
-          <div className="home-actions home-hero-actions">
-          <Link
-            href={italian ? "/it/experience/" : "/experience/"}
-            className="primary-action embroidered-button inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium transition"
-            style={{ background: "var(--bk-green)", color: "var(--action-foreground)" }}
-          >
-            {copy.projects} <ArrowUpRight size={16} />
-          </Link>
-          <a
-            href="mailto:info@complexalabs.org"
-            className="embroidered-button inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium border transition hover:bg-[var(--bk-cream-dk)]"
-            style={{ borderColor: "var(--bk-rule)", color: "var(--hero-accent)" }}
-          >
-            <Mail size={16} /> {copy.contactAction}
-          </a>
+          <div className="home-hero-actions">
+            <Link href={italian ? "/it/experience/" : "/experience/"} className="embroidered-button">
+              <ButtonStitches />
+              {copy.projects} <ArrowUpRight size={16} aria-hidden="true" />
+            </Link>
+            <a href="mailto:info@complexalabs.org" className="embroidered-button">
+              <ButtonStitches />
+              <Mail size={16} aria-hidden="true" /> {copy.contactAction}
+            </a>
           </div>
         </div>
         <div className="home-mark-wrap" aria-hidden="true">
@@ -171,8 +173,9 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
         <section id="selected-work" className="home-work" aria-label={italian ? "Esempi di lavoro" : "Examples of work"}>
           <div className="home-kicker">{italian ? "Progetti" : "Selected work"}</div>
           <SelectedWorkCards proofs={proofs} italian={italian} />
-          <Link href={italian ? "/it/experience/" : "/experience/"} className="selected-work-all-link embroidered-button">
-            See all the projects <ArrowUpRight size={14} aria-hidden="true" />
+          <Link href={italian ? "/it/experience/" : "/experience/"} className="embroidered-button">
+            <ButtonStitches />
+            {italian ? "Vedi tutti i progetti" : "See all the projects"} <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
         </section>
       </div>
@@ -187,7 +190,10 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
           <div className="home-solution-side">
             <p>{copy.solutionIntro}</p>
             <div className="home-solution-cta">
-              <a href="mailto:info@complexalabs.org" className="home-solution-action embroidered-button"><Mail size={16} /> {copy.solutionAction}</a>
+              <a href="mailto:info@complexalabs.org" className="embroidered-button">
+                <ButtonStitches />
+                <Mail size={16} aria-hidden="true" /> {copy.solutionAction}
+              </a>
             </div>
           </div>
           <div className="home-solution-steps">
