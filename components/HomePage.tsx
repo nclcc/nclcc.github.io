@@ -6,11 +6,11 @@ import SelectedWorkCards from "@/components/SelectedWorkCards";
 
 const proofsEN = [
   {
-    href: "/experience/time2fill/",
-    eyebrow: "01 · Forecast",
-    title: "Vacancy-fill forecasts for staffing teams",
-    before: "Open vacancies, but no live view of remaining time or risk.",
-    after: "Daily vacancy-level forecasts that show where to intervene.",
+    href: "/experience/political-transparency-text-analysis/",
+    eyebrow: "01 · Understand",
+    title: "Text analysis for political transparency",
+    before: "Public records spread across a difficult-to-search transparency portal.",
+    after: "An open-source AI assistant that connects documents, clauses, beneficiaries, and source pages.",
   },
   {
     href: "/experience/staffing-cltv-nbp/",
@@ -60,11 +60,11 @@ const en = {
 
 const proofsIT = [
   {
-    href: "/it/experience/time2fill/",
-    eyebrow: "01 · Prevedere",
-    title: "Previsioni sui tempi di copertura delle posizioni",
-    before: "Posizioni aperte, ma nessuna lettura aggiornata di tempi e rischio.",
-    after: "Previsioni giornaliere per decidere dove intervenire.",
+    href: "/it/experience/political-transparency-text-analysis/",
+    eyebrow: "01 · Capire",
+    title: "Analisi dei testi per la trasparenza politica",
+    before: "Atti pubblici dispersi in un portale di trasparenza difficile da interrogare.",
+    after: "Un assistente AI open source che collega documenti, clausole, beneficiari e pagine di origine.",
   },
   {
     href: "/it/experience/staffing-cltv-nbp/",

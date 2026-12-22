@@ -20,22 +20,22 @@ export const experiences: Experience[] = [
     tags: ["Direzione tecnica", "Sviluppo end-to-end"],
   },
   {
-    slug: "time2fill",
-    sector: "Risorse umane",
+    slug: "political-transparency-text-analysis",
+    sector: "Trasparenza politica",
     period: "2027",
-    title: "Time2Fill — previsioni sulla copertura delle posizioni",
+    title: "Analisi dei testi per la trasparenza politica",
     summary:
-      "Previsioni giornaliere del tempo residuo per coprire le posizioni aperte, con modelli di sopravvivenza aggiornati durante il processo di selezione.",
-    tags: ["Analisi di sopravvivenza", "Previsioni"],
+      "Uno strumento open source per interrogare gli atti pubblici di un ente locale tramite un assistente di intelligenza artificiale.",
+    tags: ["Python", "MCP", "SQLite", "Analisi dei testi"],
   },
   {
-    slug: "labourlens",
-    sector: "Mercato del lavoro",
+    slug: "campaign-engagement-topics",
+    sector: "Ricerca politica",
     period: "2027",
-    title: "LabourLens — dinamiche del mercato del lavoro",
+    title: "Gli argomenti che coinvolgono di più in campagna elettorale",
     summary:
-      "Un modello delle dinamiche di mercato che legge il flusso esterno di annunci per capire se il mercato del lavoro si sta restringendo o allentando.",
-    tags: ["Previsioni di mercato", "Domanda negli annunci di lavoro"],
+      "Studio in preparazione sui temi che generano più engagement sui social durante le campagne politiche.",
+    tags: ["Whisper", "vLLM", "Inferenza causale", "spaCy"],
   },
   {
     slug: "climpact",

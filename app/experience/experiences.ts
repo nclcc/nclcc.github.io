@@ -20,22 +20,22 @@ export const experiences: Experience[] = [
     tags: ["Technical leadership", "End-to-end development"],
   },
   {
-    slug: "time2fill",
-    sector: "Staffing",
+    slug: "political-transparency-text-analysis",
+    sector: "Political transparency",
     period: "2027",
-    title: "Time2Fill — vacancy fill forecasting",
+    title: "Text analysis for political transparency",
     summary:
-      "Daily forecasts of remaining time-to-fill for open vacancies, using survival models that update as the hiring process unfolds.",
-    tags: ["Survival analysis", "Forecasting"],
+      "An open-source tool for querying a local authority’s public records through an artificial-intelligence assistant.",
+    tags: ["Python", "MCP", "SQLite", "Text analysis"],
   },
   {
-    slug: "labourlens",
-    sector: "Labour market",
+    slug: "campaign-engagement-topics",
+    sector: "Political research",
     period: "2027",
-    title: "LabourLens — labour-market dynamics",
+    title: "The topics that drive the most engagement in election campaigns",
     summary:
-      "A market-dynamics model that reads external job-ad flow so delivery can see whether the labour market is tightening or easing.",
-    tags: ["Market forecasting", "Job-ad demand"],
+      "A study in preparation on the topics that generate the most social-media engagement during political campaigns.",
+    tags: ["Whisper", "vLLM", "Causal inference", "spaCy"],
   },
   {
     slug: "climpact",
