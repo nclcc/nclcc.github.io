@@ -127,14 +127,14 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
           <div className="home-actions home-hero-actions">
           <Link
             href={italian ? "/it/experience/" : "/experience/"}
-            className="primary-action inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium transition"
+            className="primary-action embroidered-button inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium transition"
             style={{ background: "var(--bk-green)", color: "var(--action-foreground)" }}
           >
             {copy.projects} <ArrowUpRight size={16} />
           </Link>
           <a
             href="mailto:info@complexalabs.org"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium border transition hover:bg-[var(--bk-cream-dk)]"
+            className="embroidered-button inline-flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium border transition hover:bg-[var(--bk-cream-dk)]"
             style={{ borderColor: "var(--bk-rule)", color: "var(--hero-accent)" }}
           >
             <Mail size={16} /> {copy.contactAction}
@@ -171,6 +171,9 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
         <section id="selected-work" className="home-work" aria-label={italian ? "Esempi di lavoro" : "Examples of work"}>
           <div className="home-kicker">{italian ? "Progetti" : "Selected work"}</div>
           <SelectedWorkCards proofs={proofs} italian={italian} />
+          <Link href={italian ? "/it/experience/" : "/experience/"} className="selected-work-all-link embroidered-button">
+            See all the projects <ArrowUpRight size={14} aria-hidden="true" />
+          </Link>
         </section>
       </div>
 
@@ -184,7 +187,7 @@ export default function HomePage({ italian = false }: { italian?: boolean }) {
           <div className="home-solution-side">
             <p>{copy.solutionIntro}</p>
             <div className="home-solution-cta">
-              <a href="mailto:info@complexalabs.org" className="home-solution-action"><Mail size={16} /> {copy.solutionAction}</a>
+              <a href="mailto:info@complexalabs.org" className="home-solution-action embroidered-button"><Mail size={16} /> {copy.solutionAction}</a>
             </div>
           </div>
           <div className="home-solution-steps">
